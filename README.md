@@ -21,4 +21,4 @@ git clone https://github.com/pdmoerland/wiki-biostatistiek.wiki.git
 - Nieuwe pagina? Voeg hem ook toe aan `_Sidebar.md` en, waar passend, aan `Home.md`.
 
 Zie ook [Meeschrijven](Meeschrijven) en [Auteurschap](Auteurschap).
-Vragen: statistiek@amsterdamumc.nl
+Vragen: edsconsult@amsterdamumc.nl
